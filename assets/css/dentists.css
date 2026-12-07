@@ -1,0 +1,1063 @@
+
+/* =========================================
+   DENTAL CARE - DENTISTS PAGE
+   TRUSTWORTHY TEALS THEME
+========================================= */
+
+
+/* =========================================
+   1. PAGE BANNER
+========================================= */
+
+.dentists-banner {
+    position: relative;
+    padding: 110px 0;
+    background: linear-gradient(135deg, #005F6B, #168A96);
+    text-align: center;
+    overflow: hidden;
+}
+
+.dentists-banner::before,
+.dentists-banner::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+}
+
+.dentists-banner::before {
+    width: 350px;
+    height: 350px;
+    top: -180px;
+    left: -100px;
+}
+
+.dentists-banner::after {
+    width: 450px;
+    height: 450px;
+    right: -180px;
+    bottom: -250px;
+}
+
+.dentists-banner-content {
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.dentists-banner .section-subtitle {
+    color: #A2DFF7;
+}
+
+.dentists-banner h1 {
+    color: #FFFFFF;
+    font-size: clamp(38px, 5vw, 58px);
+    margin: 15px 0;
+}
+
+.dentists-banner p {
+    max-width: 620px;
+    margin: 0 auto 25px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.dentists-breadcrumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    color: #A2DFF7;
+    font-size: 13px;
+}
+
+.dentists-breadcrumb a {
+    color: #FFFFFF;
+    transition: 0.3s ease;
+}
+
+.dentists-breadcrumb a:hover {
+    color: #A2DFF7;
+}
+
+
+/* =========================================
+   2. TEAM INTRODUCTION
+========================================= */
+
+.dentists-intro {
+    background: #FFFFFF;
+    padding-bottom: 35px;
+}
+
+.dentists-intro .section-heading {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.dentists-intro .section-heading h2 {
+    color: #004D57;
+    font-size: clamp(29px, 3vw, 42px);
+    margin: 13px 0;
+}
+
+.dentists-intro .section-heading p {
+    color: #52676B;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   3. DENTIST PROFILE CARDS
+========================================= */
+
+.dentists-team {
+    background: #F4FAFB;
+}
+
+.dentists-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.dentist-card {
+    overflow: hidden;
+    background: #FFFFFF;
+    border: 1px solid #DCECEF;
+    border-radius: 14px;
+    transition: 0.35s ease;
+}
+
+.dentist-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0, 95, 107, 0.10);
+}
+
+.dentist-image {
+    height: 320px;
+    overflow: hidden;
+    background: #E5F5F8;
+}
+
+.dentist-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.dentist-card:hover .dentist-image img {
+    transform: scale(1.06);
+}
+
+.dentist-info {
+    padding: 28px 25px 30px;
+}
+
+.dentist-specialty {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #168A96;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.dentist-info h3 {
+    color: #004D57;
+    font-size: 21px;
+    margin-bottom: 13px;
+}
+
+.dentist-info p {
+    color: #52676B;
+    font-size: 14px;
+    line-height: 1.85;
+    margin-bottom: 20px;
+}
+
+.dentist-link {
+    display: inline-block;
+    color: #005F6B;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.dentist-link:hover {
+    color: #168A96;
+    transform: translateX(4px);
+}
+
+
+/* =========================================
+   4. TEAM PROMISE
+========================================= */
+
+.dentists-promise {
+    background: #FFFFFF;
+    text-align: center;
+}
+
+.dentists-promise-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.dentists-promise h2 {
+    color: #004D57;
+    font-size: clamp(29px, 3vw, 40px);
+    margin: 14px 0;
+}
+
+.dentists-promise p {
+    color: #52676B;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+}
+
+
+/* =========================================
+   5. APPOINTMENT CTA
+========================================= */
+
+.dentists-cta {
+    padding: 75px 0;
+    background: linear-gradient(135deg, #005F6B, #168A96);
+}
+
+.dentists-cta-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.dentists-cta .section-subtitle {
+    color: #A2DFF7;
+}
+
+.dentists-cta h2 {
+    color: #FFFFFF;
+    font-size: clamp(28px, 3vw, 38px);
+    margin: 12px 0;
+}
+
+.dentists-cta p {
+    max-width: 650px;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.dentists-cta .btn-light {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 27px;
+    border-radius: 6px;
+    background: #FFFFFF;
+    color: #005F6B;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.dentists-cta .btn-light:hover {
+    background: #A2DFF7;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   6. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 991px) {
+
+    .dentists-banner {
+        padding: 90px 0;
+    }
+
+    .dentists-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dentists-cta-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .dentists-banner {
+        padding: 75px 0;
+    }
+
+    .dentist-image {
+        height: 280px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .dentists-banner {
+        padding: 65px 0;
+    }
+
+    .dentists-banner h1 {
+        font-size: 36px;
+    }
+
+    .dentists-banner p {
+        font-size: 14px;
+    }
+
+    .dentists-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dentist-image {
+        height: 320px;
+    }
+
+    .dentist-info {
+        padding: 25px 22px;
+    }
+
+    .dentists-cta {
+        padding: 60px 0;
+    }
+
+}
+
+/* =========================================
+   DENTAL CARE - ADDITIONAL DENTISTS SECTIONS
+   SMILORA-INSPIRED | TRUSTWORTHY TEALS
+========================================= */
+
+
+/* =========================================
+   7. DENTIST SOCIAL ICONS
+========================================= */
+
+.dentist-socials {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.dentist-socials a {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--light-mint);
+    color: var(--primary-dark);
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.dentist-socials a:hover {
+    background: var(--primary-color);
+    color: var(--white-color);
+    transform: translateY(-4px);
+}
+
+
+/* =========================================
+   8. DENTIST CARD POLISH
+========================================= */
+
+.dentists-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    row-gap: 35px;
+}
+
+.dentist-card {
+    border-radius: 12px;
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+.dentist-image {
+    height: 300px;
+}
+
+.dentist-image img {
+    transition: transform 0.7s ease;
+}
+
+.dentist-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-9px);
+    box-shadow: 0 20px 45px rgba(0, 95, 107, 0.12);
+}
+
+.dentist-card:hover .dentist-image img {
+    transform: scale(1.08);
+}
+
+.dentist-info {
+    padding: 25px 22px 28px;
+}
+
+.dentist-info h3 {
+    transition: color 0.3s ease;
+}
+
+.dentist-card:hover .dentist-info h3 {
+    color: var(--primary-color);
+}
+
+
+/* =========================================
+   9. TRUST SECTION
+========================================= */
+
+.dentists-trust {
+    background: var(--white-color);
+}
+
+.dentists-trust .section-heading {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.dentists-trust-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.trust-brand {
+    padding: 32px 20px;
+    text-align: center;
+    background: var(--background-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: 0.35s ease;
+}
+
+.trust-brand span {
+    display: block;
+    margin-bottom: 13px;
+    color: var(--primary-color);
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.trust-brand h3 {
+    color: var(--heading-color);
+    font-size: 17px;
+    margin: 0;
+}
+
+.trust-brand:hover {
+    transform: translateY(-7px);
+    background: var(--light-mint);
+    border-color: var(--primary-color);
+    box-shadow: 0 12px 30px rgba(0, 95, 107, 0.08);
+}
+
+
+/* =========================================
+   10. TESTIMONIAL SECTION
+========================================= */
+
+.dentists-testimonials {
+    background: var(--background-color);
+}
+
+.dentists-testimonials .section-heading {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.dentists-testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.dentist-testimonial-card {
+    padding: 32px 28px;
+    background: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: 0.35s ease;
+}
+
+.dentist-testimonial-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 16px 35px rgba(0, 95, 107, 0.09);
+}
+
+.testimonial-stars {
+    margin-bottom: 18px;
+    color: #E7AD45;
+    font-size: 19px;
+    letter-spacing: 3px;
+}
+
+.dentist-testimonial-card > p {
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+}
+
+.testimonial-author img {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.testimonial-author h3 {
+    color: var(--heading-color);
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.testimonial-author span {
+    color: var(--muted-color);
+    font-size: 12px;
+}
+
+
+/* =========================================
+   11. BLOG SECTION
+========================================= */
+
+.dentists-blog {
+    background: var(--white-color);
+}
+
+.dentists-blog .section-heading {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.dentists-blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.dentist-blog-card {
+    overflow: hidden;
+    background: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: 0.35s ease;
+}
+
+.dentist-blog-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 40px rgba(0, 95, 107, 0.10);
+}
+
+.dentist-blog-image {
+    height: 235px;
+    overflow: hidden;
+    background: var(--light-mint);
+}
+
+.dentist-blog-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.dentist-blog-card:hover .dentist-blog-image img {
+    transform: scale(1.07);
+}
+
+.dentist-blog-info {
+    padding: 25px;
+}
+
+.blog-category {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.dentist-blog-info h3 {
+    color: var(--heading-color);
+    font-size: 19px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+    transition: color 0.3s ease;
+}
+
+.dentist-blog-card:hover .dentist-blog-info h3 {
+    color: var(--primary-color);
+}
+
+.dentist-blog-info p {
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.dentist-blog-link {
+    display: inline-block;
+    color: var(--primary-dark);
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.dentist-blog-link:hover {
+    color: var(--primary-color);
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   12. CLINIC GALLERY
+========================================= */
+
+.dentists-gallery {
+    background: var(--background-color);
+}
+
+.dentists-gallery .section-heading {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.dentists-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.dentists-gallery-item {
+    height: 250px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: var(--light-mint);
+}
+
+.dentists-gallery-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.dentists-gallery-item:hover img {
+    transform: scale(1.09);
+}
+
+
+/* =========================================
+   13. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .dentists-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .dentist-image {
+        height: 280px;
+    }
+
+    .dentists-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 991px) {
+
+    .dentists-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dentists-trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dentists-testimonial-grid,
+    .dentists-blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dentists-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .dentists-testimonial-grid,
+    .dentists-blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dentist-image {
+        height: 320px;
+    }
+
+    .dentists-gallery-item {
+        height: 220px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .dentists-grid,
+    .dentists-trust-grid,
+    .dentists-gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dentist-image {
+        height: 340px;
+    }
+
+    .dentist-info {
+        padding: 25px 22px;
+    }
+
+    .dentist-testimonial-card {
+        padding: 26px 22px;
+    }
+
+    .dentist-blog-image {
+        height: 220px;
+    }
+
+    .dentists-gallery-item {
+        height: 250px;
+    }
+
+}
+
+
+/* =========================================
+   14. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .dentist-card,
+    .dentist-image img,
+    .dentist-socials a,
+    .trust-brand,
+    .dentist-testimonial-card,
+    .dentist-blog-card,
+    .dentist-blog-image img,
+    .dentists-gallery-item img {
+        transition: none !important;
+        transform: none !important;
+    }
+
+}
+
+/* =========================================
+   DENTISTS PAGE - PREMIUM BANNER POLISH
+========================================= */
+
+.dentists-banner {
+    position: relative;
+    padding: 125px 0;
+    background:
+        radial-gradient(
+            circle at 12% 20%,
+            rgba(162, 223, 247, 0.16),
+            transparent 30%
+        ),
+        linear-gradient(
+            120deg,
+            #004D57 0%,
+            #006D78 55%,
+            #168A96 100%
+        );
+}
+
+.dentists-banner::before {
+    width: 420px;
+    height: 420px;
+    top: -210px;
+    left: -130px;
+    border-color: rgba(255, 255, 255, 0.13);
+}
+
+.dentists-banner::after {
+    width: 500px;
+    height: 500px;
+    right: -220px;
+    bottom: -280px;
+    border-color: rgba(162, 223, 247, 0.18);
+}
+
+.dentists-banner .section-subtitle {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 1px solid rgba(162, 223, 247, 0.35);
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #A2DFF7;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.dentists-banner h1 {
+    margin: 22px 0;
+    font-size: clamp(40px, 5vw, 62px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.15;
+}
+
+.dentists-banner p {
+    line-height: 2;
+}
+
+.dentists-breadcrumb {
+    margin-top: 32px;
+    gap: 14px;
+}
+
+.dentists-breadcrumb a {
+    font-weight: 600;
+}
+
+@media (max-width: 576px) {
+    .dentists-banner {
+        padding: 80px 0;
+    }
+
+    .dentists-banner h1 {
+        font-size: 36px;
+        letter-spacing: -0.7px;
+    }
+}
+
+/* =========================================
+   DENTISTS PAGE - PREMIUM PROFILE CARDS
+========================================= */
+
+.dentists-team {
+    background:
+        linear-gradient(
+            180deg,
+            #F4FAFB 0%,
+            #FFFFFF 100%
+        );
+}
+
+.dentists-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px;
+    row-gap: 35px;
+    align-items: stretch;
+}
+
+.dentist-card {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #DCECEF;
+    border-radius: 16px;
+    background: #FFFFFF;
+    box-shadow: 0 5px 20px rgba(0, 77, 87, 0.035);
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+.dentist-card:hover {
+    transform: translateY(-10px);
+    border-color: #168A96;
+    box-shadow: 0 22px 45px rgba(0, 95, 107, 0.12);
+}
+
+.dentist-image {
+    position: relative;
+    height: 290px;
+    overflow: hidden;
+    background: #E5F5F8;
+}
+
+.dentist-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 77, 87, 0.16),
+        transparent 45%
+    );
+    pointer-events: none;
+}
+
+.dentist-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.dentist-card:hover .dentist-image img {
+    transform: scale(1.09);
+}
+
+.dentist-info {
+    padding: 25px 21px 28px;
+}
+
+.dentist-specialty {
+    display: inline-block;
+    margin-bottom: 13px;
+    padding: 7px 11px;
+    border-radius: 30px;
+    background: #E5F5F8;
+    color: #005F6B;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+.dentist-info h3 {
+    margin-bottom: 12px;
+    color: #004D57;
+    font-size: 19px;
+    line-height: 1.4;
+    transition: color 0.3s ease;
+}
+
+.dentist-card:hover .dentist-info h3 {
+    color: #168A96;
+}
+
+.dentist-info p {
+    min-height: 78px;
+    margin-bottom: 18px;
+    color: #52676B;
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+.dentist-socials {
+    gap: 9px;
+    margin-top: 18px;
+    padding-top: 17px;
+    border-top: 1px solid #DCECEF;
+}
+
+.dentist-socials a {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #DCECEF;
+    background: #F4FAFB;
+    color: #005F6B;
+    font-size: 12px;
+}
+
+.dentist-socials a:hover {
+    border-color: #168A96;
+    background: #168A96;
+    color: #FFFFFF;
+    transform: translateY(-4px);
+}
+
+/* Tablet */
+@media (max-width: 1100px) {
+    .dentists-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Small tablet */
+@media (max-width: 991px) {
+    .dentists-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    .dentists-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .dentist-image {
+        height: 340px;
+    }
+
+    .dentist-info {
+        padding: 25px 23px;
+    }
+
+    .dentist-info p {
+        min-height: auto;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .dentist-card,
+    .dentist-image img,
+    .dentist-info h3,
+    .dentist-socials a {
+        transition: none !important;
+    }
+
+    .dentist-card:hover,
+    .dentist-card:hover .dentist-image img,
+    .dentist-socials a:hover {
+        transform: none !important;
+    }
+}

@@ -1,0 +1,1181 @@
+
+/* =========================================
+   DENTAL CARE - SERVICES DETAIL PAGE
+   TRUSTWORTHY TEALS THEME
+========================================= */
+
+
+/* =========================================
+   1. PAGE BANNER
+========================================= */
+
+.service-detail-banner {
+    position: relative;
+    padding: 110px 0;
+    background: linear-gradient(135deg, #005F6B, #168A96);
+    text-align: center;
+    overflow: hidden;
+}
+
+.service-detail-banner::before,
+.service-detail-banner::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+}
+
+.service-detail-banner::before {
+    width: 350px;
+    height: 350px;
+    top: -180px;
+    left: -100px;
+}
+
+.service-detail-banner::after {
+    width: 450px;
+    height: 450px;
+    right: -180px;
+    bottom: -250px;
+}
+
+.service-detail-banner-content {
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.service-detail-banner .section-subtitle {
+    color: #A2DFF7;
+}
+
+.service-detail-banner h1 {
+    color: #FFFFFF;
+    font-size: clamp(38px, 5vw, 58px);
+    margin: 15px 0;
+}
+
+.service-detail-banner p {
+    max-width: 620px;
+    margin: 0 auto 25px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.services-breadcrumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    color: #A2DFF7;
+    font-size: 13px;
+}
+
+.services-breadcrumb a {
+    color: #FFFFFF;
+    transition: 0.3s ease;
+}
+
+.services-breadcrumb a:hover {
+    color: #A2DFF7;
+}
+
+
+/* =========================================
+   2. SERVICE OVERVIEW
+========================================= */
+
+.service-detail-overview {
+    background: #FFFFFF;
+}
+
+.service-detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.service-detail-image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.service-detail-image img {
+    display: block;
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.service-detail-image:hover img {
+    transform: scale(1.04);
+}
+
+.service-detail-content .section-subtitle,
+.service-process-content .section-subtitle {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.service-detail-content h2,
+.service-process-content h2 {
+    color: #004D57;
+    font-size: clamp(29px, 3vw, 40px);
+    line-height: 1.3;
+    margin-bottom: 22px;
+}
+
+.service-detail-content p,
+.service-process-content > p {
+    color: #52676B;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.service-detail-content .btn {
+    margin-top: 12px;
+}
+
+
+/* =========================================
+   3. BENEFITS SECTION
+========================================= */
+
+.service-detail-benefits {
+    background: #F4FAFB;
+}
+
+.service-detail-benefits .section-heading {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.service-detail-benefits .section-heading h2,
+.service-detail-faq .section-heading h2 {
+    color: #004D57;
+    font-size: clamp(28px, 3vw, 40px);
+    margin: 12px 0;
+}
+
+.service-detail-benefits .section-heading p,
+.service-detail-faq .section-heading p {
+    color: #52676B;
+    line-height: 1.8;
+}
+
+.service-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.service-benefit-card {
+    padding: 35px 25px;
+    background: #FFFFFF;
+    border: 1px solid #DCECEF;
+    border-radius: 12px;
+    transition: 0.35s ease;
+}
+
+.service-benefit-card:hover {
+    transform: translateY(-8px);
+    border-color: #168A96;
+    box-shadow: 0 15px 35px rgba(0, 95, 107, 0.09);
+}
+
+.benefit-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    margin-bottom: 23px;
+    border-radius: 12px;
+    background: #E5F5F8;
+    color: #005F6B;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.service-benefit-card h3 {
+    color: #004D57;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.service-benefit-card p {
+    color: #52676B;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   4. TREATMENT PROCESS
+========================================= */
+
+.service-detail-process {
+    background: #FFFFFF;
+}
+
+.service-process-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.service-process-content > p {
+    margin-bottom: 30px;
+}
+
+.process-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #DCECEF;
+}
+
+.process-number {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #E5F5F8;
+    color: #005F6B;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.process-step h3 {
+    color: #004D57;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.process-step p {
+    color: #52676B;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.service-process-image {
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.service-process-image img {
+    display: block;
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.service-process-image:hover img {
+    transform: scale(1.04);
+}
+
+
+/* =========================================
+   5. FAQ SECTION
+========================================= */
+
+.service-detail-faq {
+    background: #F4FAFB;
+}
+
+.service-detail-faq .section-heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.service-faq-list {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.service-faq-item {
+    padding: 25px 30px;
+    margin-bottom: 15px;
+    background: #FFFFFF;
+    border: 1px solid #DCECEF;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.service-faq-item:hover {
+    border-color: #168A96;
+}
+
+.service-faq-item h3 {
+    color: #004D57;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.service-faq-item p {
+    color: #52676B;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   6. APPOINTMENT CTA
+========================================= */
+
+.service-detail-cta {
+    padding: 75px 0;
+    background: linear-gradient(135deg, #005F6B, #168A96);
+}
+
+.service-detail-cta-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.service-detail-cta .section-subtitle {
+    color: #A2DFF7;
+}
+
+.service-detail-cta h2 {
+    color: #FFFFFF;
+    font-size: clamp(28px, 3vw, 38px);
+    margin: 12px 0;
+}
+
+.service-detail-cta p {
+    max-width: 650px;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.service-detail-cta .btn-light {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 27px;
+    border-radius: 6px;
+    background: #FFFFFF;
+    color: #005F6B;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.service-detail-cta .btn-light:hover {
+    background: #A2DFF7;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   7. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .service-benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-detail-grid,
+    .service-process-grid {
+        gap: 40px;
+    }
+
+}
+
+
+@media (max-width: 991px) {
+
+    .service-detail-banner {
+        padding: 90px 0;
+    }
+
+    .service-detail-grid,
+    .service-process-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .service-detail-image img {
+        height: 420px;
+    }
+
+    .service-process-image img {
+        height: 430px;
+    }
+
+    .service-detail-cta-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .service-detail-banner {
+        padding: 75px 0;
+    }
+
+    .service-benefits-grid {
+        gap: 18px;
+    }
+
+    .service-benefit-card {
+        padding: 28px 20px;
+    }
+
+    .service-detail-cta {
+        padding: 60px 0;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .service-detail-banner {
+        padding: 65px 0;
+    }
+
+    .service-detail-banner h1 {
+        font-size: 36px;
+    }
+
+    .service-detail-banner p {
+        font-size: 14px;
+    }
+
+    .service-detail-image img,
+    .service-process-image img {
+        height: 300px;
+    }
+
+    .service-benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-benefit-card {
+        padding: 25px;
+    }
+
+    .process-step {
+        gap: 14px;
+    }
+
+    .service-faq-item {
+        padding: 22px 18px;
+    }
+
+    .service-faq-item h3 {
+        font-size: 16px;
+    }
+
+    .service-detail-cta-content {
+        gap: 25px;
+    }
+
+}
+
+/* =========================================
+   8. SERVICES DETAIL - ANIMATION POLISH
+========================================= */
+
+/* Overview image hover */
+.service-detail-image img,
+.service-process-image img {
+    will-change: transform;
+}
+
+/* Benefit card entrance polish */
+.service-benefit-card {
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+/* Process step hover */
+.process-step {
+    transition: transform 0.35s ease;
+}
+
+.process-step:hover {
+    transform: translateX(6px);
+}
+
+.process-step .process-number {
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.process-step:hover .process-number {
+    background: var(--primary-color);
+    color: var(--white-color);
+    transform: scale(1.08);
+}
+
+/* FAQ hover polish */
+.service-faq-item {
+    transition:
+        border-color 0.35s ease,
+        box-shadow 0.35s ease,
+        transform 0.35s ease;
+}
+
+.service-faq-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 95, 107, 0.06);
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .service-detail-image img,
+    .service-process-image img,
+    .service-benefit-card,
+    .process-step,
+    .process-step .process-number,
+    .service-faq-item {
+        transition: none;
+        transform: none;
+    }
+}
+
+/* =========================================
+   SERVICE DETAIL BANNER - PREMIUM POLISH
+========================================= */
+
+.service-detail-banner {
+    padding: 120px 0;
+    background:
+        radial-gradient(
+            circle at 12% 20%,
+            rgba(162, 223, 247, 0.15),
+            transparent 30%
+        ),
+        linear-gradient(
+            120deg,
+            #004D57 0%,
+            #006D78 55%,
+            #168A96 100%
+        );
+}
+
+.service-detail-banner-content {
+    max-width: 780px;
+}
+
+.service-detail-banner .section-subtitle {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 1px solid rgba(162, 223, 247, 0.35);
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--accent-color);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.service-detail-banner h1 {
+    margin: 22px 0;
+    font-size: clamp(40px, 5vw, 60px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.15;
+}
+
+.service-detail-banner p {
+    line-height: 2;
+}
+
+.service-detail-banner .services-breadcrumb {
+    margin-top: 32px;
+    gap: 14px;
+}
+
+.services-breadcrumb a {
+    font-weight: 600;
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    .service-detail-banner {
+        padding: 80px 0;
+    }
+
+    .service-detail-banner h1 {
+        font-size: 36px;
+        letter-spacing: -0.7px;
+    }
+
+}
+
+/* =========================================
+   SERVICE OVERVIEW - PREMIUM POLISH
+========================================= */
+
+.service-detail-grid {
+    gap: 80px;
+}
+
+.service-detail-image {
+    isolation: isolate;
+    overflow: visible;
+    position: relative;
+    background: transparent;
+}
+
+.service-detail-image::before {
+    content: "";
+    position: absolute;
+    top: -15px;
+    left: -15px;
+    width: 75%;
+    height: 75%;
+    border: 2px solid var(--accent-color);
+    border-radius: 18px 18px 18px 75px;
+    z-index: -1;
+}
+
+.service-detail-image img {
+    position: relative;
+    z-index: 1;
+    border-radius: 15px 15px 90px 15px;
+    box-shadow: 0 20px 45px rgba(0, 77, 87, 0.10);
+}
+
+.service-detail-content h2 {
+    letter-spacing: -0.7px;
+    line-height: 1.25;
+}
+
+.service-detail-content p {
+    line-height: 2;
+}
+
+.service-detail-content .btn {
+    margin-top: 18px;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.service-detail-content .btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 95, 107, 0.18);
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+    .service-detail-grid {
+        gap: 45px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    .service-detail-image::before {
+        top: -8px;
+        left: -8px;
+    }
+
+    .service-detail-image img {
+        border-radius: 14px 14px 65px 14px;
+    }
+
+}
+
+/* =========================================
+   BENEFITS SECTION - PREMIUM POLISH
+========================================= */
+
+.service-detail-benefits .section-heading {
+    max-width: 750px;
+    margin-bottom: 60px;
+}
+
+.service-detail-benefits .section-heading h2 {
+    letter-spacing: -0.8px;
+}
+
+.service-benefits-grid {
+    align-items: stretch;
+    gap: 25px;
+}
+
+.service-benefit-card {
+    position: relative;
+    overflow: hidden;
+    padding: 38px 28px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 77, 87, 0.035);
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.service-benefit-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: var(--primary-color);
+    transition: width 0.4s ease;
+}
+
+.service-benefit-card:hover::before {
+    width: 100%;
+}
+
+.service-benefit-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent-color);
+    box-shadow: 0 20px 40px rgba(0, 77, 87, 0.10);
+}
+
+.benefit-icon {
+    width: 62px;
+    height: 62px;
+    margin-bottom: 27px;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    background: linear-gradient(
+        135deg,
+        var(--light-mint),
+        #FFFFFF
+    );
+    color: var(--primary-color);
+    transition:
+        transform 0.4s ease,
+        background 0.4s ease,
+        color 0.4s ease;
+}
+
+.service-benefit-card:hover .benefit-icon {
+    transform: translateY(-4px) rotate(-5deg);
+    background: var(--primary-color);
+    color: var(--white-color);
+}
+
+.service-benefit-card h3 {
+    margin-bottom: 14px;
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.service-benefit-card p {
+    line-height: 1.9;
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    .service-detail-benefits .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .service-benefit-card {
+        padding: 30px 25px;
+    }
+
+}
+
+/* =========================================
+   TREATMENT PROCESS - PREMIUM POLISH
+========================================= */
+
+.service-detail-process {
+    overflow: hidden;
+}
+
+.service-detail-process .section-heading {
+    margin-bottom: 55px;
+}
+
+.service-detail-process .section-heading h2 {
+    letter-spacing: -0.8px;
+}
+
+.process-step {
+    position: relative;
+    padding: 25px 25px 25px 85px;
+    margin-bottom: 18px;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    background: var(--white-color);
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.process-step:hover {
+    transform: translateX(7px);
+    border-color: var(--accent-hover);
+    box-shadow: 0 12px 30px rgba(0, 77, 87, 0.07);
+}
+
+.process-step-number {
+    position: absolute;
+    top: 25px;
+    left: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    background: var(--light-mint);
+    color: var(--primary-dark);
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.process-step h3 {
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+
+.process-step p {
+    line-height: 1.85;
+}
+
+.service-detail-process-image {
+    position: relative;
+}
+
+.service-detail-process-image::before {
+    content: "";
+    position: absolute;
+    right: -15px;
+    bottom: -15px;
+    width: 65%;
+    height: 65%;
+    border-radius: 15px 15px 65px 15px;
+    background: var(--light-mint);
+    z-index: -1;
+}
+
+.service-detail-process-image img {
+    position: relative;
+    width: 100%;
+    border-radius: 15px 65px 15px 15px;
+    box-shadow: 0 20px 45px rgba(0, 77, 87, 0.10);
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+
+    .service-detail-process-image {
+        margin-top: 25px;
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    .process-step {
+        padding: 22px 18px 22px 72px;
+    }
+
+    .process-step-number {
+        left: 15px;
+        width: 42px;
+        height: 42px;
+    }
+
+    .service-detail-process-image::before {
+        right: -7px;
+        bottom: -7px;
+    }
+
+}
+
+/* =========================================
+   FAQ ACCORDION - PREMIUM POLISH
+========================================= */
+
+.service-detail-faq {
+    background: var(--background-color);
+}
+
+.service-detail-faq .section-heading {
+    max-width: 700px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.service-faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.service-faq-item {
+    margin-bottom: 16px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    background: var(--white-color);
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.service-faq-item[open] {
+    border-color: var(--accent-hover);
+    box-shadow: 0 12px 30px rgba(0, 77, 87, 0.07);
+}
+
+.service-faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px 28px;
+    color: var(--heading-color);
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.5;
+    cursor: pointer;
+    list-style: none;
+}
+
+.service-faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.service-faq-item summary::marker {
+    content: "";
+}
+
+.faq-toggle {
+    position: relative;
+    flex: 0 0 34px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: var(--light-mint);
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.faq-toggle::before,
+.faq-toggle::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 13px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--primary-dark);
+    transform: translate(-50%, -50%);
+}
+
+.faq-toggle::after {
+    transform: translate(-50%, -50%) rotate(90deg);
+    transition: transform 0.3s ease;
+}
+
+.service-faq-item[open] .faq-toggle {
+    background: var(--primary-color);
+}
+
+.service-faq-item[open] .faq-toggle::before {
+    background: var(--white-color);
+}
+
+.service-faq-item[open] .faq-toggle::after {
+    background: var(--white-color);
+    transform: translate(-50%, -50%) rotate(0);
+}
+
+.service-faq-answer {
+    padding: 0 28px 25px;
+    animation: faqReveal 0.3s ease;
+}
+
+.service-faq-answer p {
+    margin: 0;
+    color: var(--text-color);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+@keyframes faqReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    .service-detail-faq .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .service-faq-item summary {
+        padding: 20px;
+        font-size: 15px;
+    }
+
+    .service-faq-answer {
+        padding: 0 20px 22px;
+    }
+
+}
+
+/* =========================================
+   APPOINTMENT CTA - PREMIUM POLISH
+========================================= */
+
+.service-detail-cta {
+    position: relative;
+    overflow: hidden;
+    padding: 85px 0;
+    background: linear-gradient(
+        120deg,
+        #004D57 0%,
+        #006D78 55%,
+        #168A96 100%
+    );
+}
+
+.service-detail-cta::before,
+.service-detail-cta::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.service-detail-cta::before {
+    width: 350px;
+    height: 350px;
+    top: -190px;
+    right: 8%;
+}
+
+.service-detail-cta::after {
+    width: 250px;
+    height: 250px;
+    bottom: -160px;
+    left: 5%;
+}
+
+.service-detail-cta-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.service-detail-cta .section-subtitle {
+    color: var(--accent-color);
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.service-detail-cta h2 {
+    max-width: 650px;
+    margin: 15px 0;
+    color: var(--white-color);
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.25;
+    letter-spacing: -0.8px;
+}
+
+.service-detail-cta p {
+    max-width: 580px;
+    margin-bottom: 0;
+    color: rgba(255, 255, 255, 0.82);
+    line-height: 1.9;
+}
+
+.service-detail-cta .btn {
+    flex-shrink: 0;
+    padding: 17px 30px;
+    border-radius: 8px;
+    font-weight: 700;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.service-detail-cta .btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+
+    .service-detail-cta-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    .service-detail-cta {
+        padding: 65px 0;
+    }
+
+    .service-detail-cta h2 {
+        font-size: 30px;
+    }
+
+    .service-detail-cta .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+}

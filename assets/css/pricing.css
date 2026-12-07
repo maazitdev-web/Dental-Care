@@ -1,0 +1,590 @@
+
+/* =========================================
+   DENTAL CARE - PRICING PAGE
+   TRUSTWORTHY TEALS THEME
+========================================= */
+
+
+/* =========================================
+   1. PAGE BANNER
+========================================= */
+
+.pricing-banner {
+    position: relative;
+    padding: 110px 0;
+    background: linear-gradient(135deg, #005F6B, #168A96);
+    text-align: center;
+    overflow: hidden;
+}
+
+.pricing-banner::before,
+.pricing-banner::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+}
+
+.pricing-banner::before {
+    width: 350px;
+    height: 350px;
+    top: -180px;
+    left: -100px;
+}
+
+.pricing-banner::after {
+    width: 450px;
+    height: 450px;
+    right: -180px;
+    bottom: -250px;
+}
+
+.pricing-banner-content {
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.pricing-banner .section-subtitle {
+    color: #A2DFF7;
+}
+
+.pricing-banner h1 {
+    color: #FFFFFF;
+    font-size: clamp(38px, 5vw, 58px);
+    margin: 15px 0;
+}
+
+.pricing-banner p {
+    max-width: 620px;
+    margin: 0 auto 25px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.pricing-breadcrumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    color: #A2DFF7;
+    font-size: 13px;
+}
+
+.pricing-breadcrumb a {
+    color: #FFFFFF;
+    transition: 0.3s ease;
+}
+
+.pricing-breadcrumb a:hover {
+    color: #A2DFF7;
+}
+
+
+/* =========================================
+   2. PRICING INTRODUCTION
+========================================= */
+
+.pricing-intro {
+    background: #FFFFFF;
+    padding-bottom: 45px;
+}
+
+.pricing-intro .section-heading {
+    max-width: 780px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.pricing-intro .section-heading h2 {
+    color: #004D57;
+    font-size: clamp(29px, 3vw, 42px);
+    margin: 13px 0;
+}
+
+.pricing-intro .section-heading p {
+    color: #52676B;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   3. PRICING CARDS
+========================================= */
+
+.pricing-plans {
+    background: #F4FAFB;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+    gap: 28px;
+}
+
+.pricing-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: #FFFFFF;
+    border: 1px solid #DCECEF;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: 0.35s ease;
+}
+
+.pricing-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0, 95, 107, 0.10);
+}
+
+.pricing-card-header {
+    padding: 38px 28px 28px;
+    border-bottom: 1px solid #DCECEF;
+}
+
+.pricing-label {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: #168A96;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.pricing-card-header h3 {
+    color: #004D57;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.pricing-card-header p {
+    color: #84999D;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.pricing-card-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 30px 28px;
+}
+
+.pricing-card-body ul {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.pricing-card-body ul li {
+    position: relative;
+    padding-left: 27px;
+    color: #52676B;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.pricing-card-body ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #168A96;
+    font-weight: 800;
+}
+
+.pricing-card-body .btn {
+    width: 100%;
+    margin-top: auto;
+    text-align: center;
+}
+
+
+/* FEATURED PRICING CARD */
+
+.featured-pricing {
+    border: 2px solid #168A96;
+    box-shadow: 0 12px 35px rgba(0, 95, 107, 0.08);
+}
+
+.pricing-popular {
+    padding: 11px 15px;
+    background: #005F6B;
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.featured-pricing .pricing-card-header {
+    padding-top: 28px;
+}
+
+.pricing-disclaimer {
+    max-width: 850px;
+    margin: 35px auto 0;
+    color: #84999D;
+    font-size: 13px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+
+/* =========================================
+   4. TREATMENT PRICE LIST
+========================================= */
+
+.price-list-section {
+    background: #FFFFFF;
+}
+
+.price-list-section .section-heading {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.price-list-section .section-heading h2 {
+    color: #004D57;
+    font-size: clamp(29px, 3vw, 40px);
+    margin: 13px 0;
+}
+
+.price-list-section .section-heading p {
+    color: #52676B;
+    line-height: 1.8;
+}
+
+.price-list {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.price-list-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 24px 28px;
+    margin-bottom: 14px;
+    background: #F4FAFB;
+    border: 1px solid #DCECEF;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.price-list-item:hover {
+    border-color: #168A96;
+    transform: translateX(5px);
+}
+
+.price-list-item h3 {
+    color: #004D57;
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.price-list-item p {
+    color: #84999D;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.price-list-item a {
+    flex-shrink: 0;
+    color: #005F6B;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.price-list-item a:hover {
+    color: #168A96;
+}
+
+
+/* =========================================
+   5. PRICING FAQ
+========================================= */
+
+.pricing-faq {
+    background: #F4FAFB;
+}
+
+.pricing-faq .section-heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.pricing-faq .section-heading h2 {
+    color: #004D57;
+    font-size: clamp(29px, 3vw, 40px);
+    margin: 13px 0;
+}
+
+.pricing-faq .section-heading p {
+    color: #52676B;
+    line-height: 1.8;
+}
+
+.pricing-faq-list {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.pricing-faq-item {
+    padding: 25px 30px;
+    margin-bottom: 15px;
+    background: #FFFFFF;
+    border: 1px solid #DCECEF;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.pricing-faq-item:hover {
+    border-color: #168A96;
+}
+
+.pricing-faq-item h3 {
+    color: #004D57;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.pricing-faq-item p {
+    color: #52676B;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   6. APPOINTMENT CTA
+========================================= */
+
+.pricing-cta {
+    padding: 75px 0;
+    background: linear-gradient(135deg, #005F6B, #168A96);
+}
+
+.pricing-cta-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.pricing-cta .section-subtitle {
+    color: #A2DFF7;
+}
+
+.pricing-cta h2 {
+    color: #FFFFFF;
+    font-size: clamp(28px, 3vw, 38px);
+    margin: 12px 0;
+}
+
+.pricing-cta p {
+    max-width: 650px;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.pricing-cta .btn-light {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 27px;
+    border-radius: 6px;
+    background: #FFFFFF;
+    color: #005F6B;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.pricing-cta .btn-light:hover {
+    background: #A2DFF7;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   7. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .pricing-grid {
+        gap: 18px;
+    }
+
+    .pricing-card-header,
+    .pricing-card-body {
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+}
+
+@media (max-width: 991px) {
+
+    .pricing-banner {
+        padding: 90px 0;
+    }
+
+    .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .featured-pricing {
+        grid-column: 1 / -1;
+    }
+
+    .pricing-cta-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .pricing-banner {
+        padding: 75px 0;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-pricing {
+        grid-column: auto;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .pricing-banner {
+        padding: 65px 0;
+    }
+
+    .pricing-banner h1 {
+        font-size: 36px;
+    }
+
+    .pricing-banner p {
+        font-size: 14px;
+    }
+
+    .pricing-card-header {
+        padding: 30px 23px 23px;
+    }
+
+    .pricing-card-body {
+        padding: 25px 23px;
+    }
+
+    .price-list-item {
+        align-items: flex-start;
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .price-list-item h3 {
+        font-size: 14px;
+    }
+
+    .price-list-item a {
+        font-size: 12px;
+    }
+
+    .pricing-faq-item {
+        padding: 22px 18px;
+    }
+
+    .pricing-faq-item h3 {
+        font-size: 16px;
+    }
+
+    .pricing-cta {
+        padding: 60px 0;
+    }
+
+}
+
+/* =========================================
+   8. PRICING PAGE - ANIMATION POLISH
+========================================= */
+
+/* Pricing card hover polish */
+.pricing-card {
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+.pricing-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Featured card highlight */
+.featured-pricing {
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.featured-pricing:hover {
+    box-shadow: 0 22px 45px rgba(0, 95, 107, 0.14);
+}
+
+/* Price list hover */
+.price-list-item {
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.price-list-item:hover {
+    box-shadow: 0 8px 22px rgba(0, 95, 107, 0.07);
+}
+
+/* FAQ hover polish */
+.pricing-faq-item {
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.pricing-faq-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 95, 107, 0.06);
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .pricing-card,
+    .featured-pricing,
+    .price-list-item,
+    .pricing-faq-item {
+        transition: none;
+        transform: none;
+    }
+}

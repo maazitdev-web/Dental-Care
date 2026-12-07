@@ -1,0 +1,1117 @@
+
+/* ========================================
+   DENTAL CARE - ABOUT PAGE STYLES
+   Trustworthy Teals Theme
+======================================== */
+
+
+/* ========================================
+   1. ABOUT PAGE BANNER
+======================================== */
+
+.about-banner {
+    position: relative;
+    overflow: hidden;
+    padding: 95px 0;
+    background: linear-gradient(
+        120deg,
+        #E5F5F8 0%,
+        #F4FAFB 55%,
+        #D9F0F4 100%
+    );
+    text-align: center;
+}
+
+.about-banner-content {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.about-banner .section-subtitle {
+    margin-bottom: 18px;
+}
+
+.about-banner h1 {
+    margin-bottom: 20px;
+    color: var(--heading-color);
+    font-size: clamp(38px, 5vw, 55px);
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.about-banner h1 span {
+    color: var(--primary-color);
+}
+
+.about-banner-content > p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: var(--text-color);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.about-breadcrumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+    color: var(--muted-color);
+    font-size: 13px;
+}
+
+.about-breadcrumb a {
+    color: var(--primary-color);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.about-breadcrumb a:hover {
+    color: var(--primary-dark);
+}
+
+
+/* ========================================
+   2. ABOUT INTRODUCTION
+======================================== */
+
+.about-introduction {
+    background: var(--white-color);
+}
+
+.about-intro-container {
+    display: grid;
+    grid-template-columns: 0.9fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.about-intro-image {
+    position: relative;
+    min-height: 490px;
+}
+
+.about-intro-image > img {
+    display: block;
+    width: 100%;
+    height: 490px;
+    border-radius: 15px 15px 100px 15px;
+    object-fit: cover;
+    box-shadow: 0 20px 50px rgba(0, 77, 87, 0.1);
+}
+
+.about-image-badge {
+    position: absolute;
+    right: -25px;
+    bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 170px;
+    padding: 22px;
+    border-radius: 12px;
+    background: var(--primary-dark);
+    color: var(--white-color);
+    box-shadow: 0 12px 30px rgba(0, 95, 107, 0.2);
+}
+
+.about-image-badge strong {
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.about-image-badge span {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 12px;
+}
+
+.about-intro-content h2 {
+    margin-bottom: 22px;
+    color: var(--heading-color);
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.about-intro-content h2 span {
+    color: var(--primary-color);
+}
+
+.about-intro-content > p {
+    margin-bottom: 17px;
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.about-intro-content .btn {
+    margin-top: 15px;
+}
+
+
+/* ========================================
+   3. MISSION, VISION & VALUES
+======================================== */
+
+.mission-vision-section {
+    background: var(--background-color);
+}
+
+.mission-vision-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.mission-card {
+    padding: 38px 30px;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    background: var(--white-color);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0, 77, 87, 0.08);
+}
+
+.mission-card-icon {
+    display: flex;
+    width: 65px;
+    height: 65px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 23px;
+    border-radius: 16px;
+    background: var(--light-mint);
+    color: var(--primary-color);
+    font-size: 27px;
+}
+
+.mission-card h3 {
+    margin-bottom: 15px;
+    color: var(--heading-color);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.mission-card p {
+    color: var(--text-color);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* ========================================
+   4. ABOUT STATISTICS
+======================================== */
+
+.about-statistics {
+    padding: 65px 0;
+    background: var(--primary-dark);
+}
+
+.about-statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.about-stat-item {
+    padding: 15px;
+    border-right: 1px solid rgba(255, 255, 255, 0.18);
+    text-align: center;
+}
+
+.about-stat-item:last-child {
+    border-right: none;
+}
+
+.about-stat-item h3 {
+    margin-bottom: 10px;
+    color: var(--white-color);
+    font-size: 42px;
+    font-weight: 800;
+}
+
+.about-stat-item p {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 13px;
+}
+
+
+/* ========================================
+   5. WHY CHOOSE US
+======================================== */
+
+.about-why-section {
+    background: var(--white-color);
+}
+
+.about-why-container {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.about-why-content h2 {
+    margin-bottom: 20px;
+    color: var(--heading-color);
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.about-why-content h2 span {
+    color: var(--primary-color);
+}
+
+.about-why-content > p {
+    margin-bottom: 30px;
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.about-why-feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    margin-bottom: 25px;
+}
+
+.about-why-feature > span {
+    display: flex;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--light-mint);
+    color: var(--primary-color);
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.about-why-feature h3 {
+    margin-bottom: 7px;
+    color: var(--heading-color);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.about-why-feature p {
+    color: var(--text-color);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.about-why-image img {
+    display: block;
+    width: 100%;
+    height: 500px;
+    border-radius: 100px 15px 15px 15px;
+    object-fit: cover;
+    box-shadow: 0 20px 50px rgba(0, 77, 87, 0.1);
+}
+
+
+/* ========================================
+   6. DENTAL TEAM
+======================================== */
+
+.about-team-section {
+    background: var(--background-color);
+}
+
+.about-team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.about-team-card {
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    background: var(--white-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-team-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 40px rgba(0, 77, 87, 0.1);
+}
+
+.about-team-image {
+    overflow: hidden;
+    height: 330px;
+    background: var(--light-mint);
+}
+
+.about-team-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.about-team-card:hover .about-team-image img {
+    transform: scale(1.06);
+}
+
+.about-team-info {
+    padding: 24px 20px;
+    text-align: center;
+}
+
+.about-team-info h3 {
+    margin-bottom: 8px;
+    color: var(--heading-color);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.about-team-info span {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.about-team-button {
+    margin-top: 45px;
+    text-align: center;
+}
+
+
+/* ========================================
+   7. ABOUT PAGE CTA
+======================================== */
+
+.about-cta-section {
+    padding: 85px 0;
+    background: linear-gradient(
+        120deg,
+        var(--primary-dark),
+        #168A96
+    );
+}
+
+.about-cta-content {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-cta-content .section-subtitle {
+    color: var(--accent-color);
+}
+
+.about-cta-content h2 {
+    margin-bottom: 20px;
+    color: var(--white-color);
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.about-cta-content > p {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   8. RESPONSIVE - TABLETS
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .about-intro-container,
+    .about-why-container {
+        gap: 45px;
+    }
+
+}
+
+
+/* ========================================
+   9. RESPONSIVE - SMALL TABLETS
+======================================== */
+
+@media (max-width: 991px) {
+
+    .about-banner {
+        padding: 75px 0;
+    }
+
+    .about-intro-container,
+    .about-why-container {
+        gap: 35px;
+    }
+
+    .about-intro-image,
+    .about-intro-image > img {
+        min-height: 400px;
+        height: 400px;
+    }
+
+    .about-why-image img {
+        height: 420px;
+    }
+
+    .mission-vision-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-team-card:last-child {
+        grid-column: 1 / -1;
+        max-width: 400px;
+        width: 100%;
+        justify-self: center;
+    }
+
+}
+
+
+/* ========================================
+   10. RESPONSIVE - MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+
+    .about-banner {
+        padding: 65px 0;
+    }
+
+    .about-banner h1 {
+        font-size: 40px;
+    }
+
+    .about-intro-container,
+    .about-why-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .about-intro-image {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .about-intro-content,
+    .about-why-content {
+        text-align: center;
+    }
+
+    .about-intro-content > p {
+        text-align: left;
+    }
+
+    .about-why-feature {
+        text-align: left;
+    }
+
+    .about-why-image img {
+        height: 380px;
+    }
+
+    .about-statistics-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 25px;
+    }
+
+    .about-stat-item:nth-child(2) {
+        border-right: none;
+    }
+
+    .mission-vision-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-team-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .about-team-image {
+        height: 270px;
+    }
+
+    .about-team-card:last-child {
+        grid-column: auto;
+        max-width: none;
+    }
+
+}
+
+
+/* ========================================
+   11. RESPONSIVE - SMALL MOBILE
+======================================== */
+
+@media (max-width: 576px) {
+
+    .about-banner {
+        padding: 55px 0;
+    }
+
+    .about-banner h1 {
+        font-size: 34px;
+    }
+
+    .about-banner-content > p {
+        font-size: 13px;
+    }
+
+    .about-intro-image {
+        width: 100%;
+        min-height: 320px;
+    }
+
+    .about-intro-image > img {
+        height: 320px;
+        border-radius: 14px 14px 65px 14px;
+    }
+
+    .about-image-badge {
+        right: -5px;
+        bottom: 15px;
+        min-width: 145px;
+        padding: 16px;
+    }
+
+    .about-intro-content h2,
+    .about-why-content h2 {
+        font-size: 30px;
+    }
+
+    .about-statistics {
+        padding: 45px 0;
+    }
+
+    .about-stat-item h3 {
+        font-size: 34px;
+    }
+
+    .about-stat-item p {
+        font-size: 11px;
+    }
+
+    .about-why-image img {
+        height: 320px;
+        border-radius: 65px 14px 14px 14px;
+    }
+
+    .about-team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-team-image {
+        height: 320px;
+    }
+
+    .about-team-card {
+        max-width: 400px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .about-cta-section {
+        padding: 65px 0;
+    }
+
+    .about-cta-content h2 {
+        font-size: 30px;
+    }
+
+}
+
+/* ========================================
+   12. ABOUT PAGE - ANIMATION POLISH
+======================================== */
+
+/* Smooth reveal timing */
+
+.about-banner-content,
+.about-intro-image,
+.about-intro-content,
+.section-heading,
+.about-why-content,
+.about-why-image,
+.about-cta-content {
+    transition-duration: 1s;
+}
+
+/* Mission and team card stagger */
+
+.mission-vision-grid > *,
+.about-team-grid > * {
+    transition-delay: var(--reveal-delay, 0ms);
+}
+
+
+
+/* Image hover polish */
+
+.about-intro-image > img,
+.about-why-image img {
+    transition:
+        transform 0.7s ease,
+        box-shadow 0.7s ease;
+}
+
+.about-intro-image:hover > img,
+.about-why-image:hover img {
+    transform: scale(1.025);
+    box-shadow: 0 25px 55px rgba(0, 77, 87, 0.16);
+}
+
+/* Mission card hover polish */
+
+.mission-card {
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+.mission-card:hover {
+    border-color: var(--primary-color);
+}
+
+/* Team card hover polish */
+
+.about-team-card {
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-statistics-grid > * {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .about-intro-image > img,
+    .about-why-image img {
+        transition: none;
+    }
+
+}
+
+/* ========================================
+   ABOUT PAGE - TEAM SECTION POLISH
+======================================== */
+
+.about-team-section .section-heading {
+    max-width: 720px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.about-team-card {
+    box-shadow: 0 8px 25px rgba(0, 77, 87, 0.04);
+}
+
+.about-team-image {
+    position: relative;
+}
+
+.about-team-info {
+    padding: 27px 20px;
+}
+
+.about-team-info h3 {
+    transition: color 0.3s ease;
+}
+
+.about-team-card:hover .about-team-info h3 {
+    color: var(--primary-color);
+}
+
+.about-team-info span {
+    display: inline-block;
+    margin-top: 3px;
+}
+
+/* ========================================
+   ABOUT INTRODUCTION - PREMIUM POLISH
+======================================== */
+
+.about-intro-image {
+    isolation: isolate;
+}
+
+/* Decorative image frame */
+.about-intro-image::before {
+    content: "";
+    position: absolute;
+    top: -15px;
+    left: -15px;
+    width: 75%;
+    height: 75%;
+    border: 2px solid var(--accent-color);
+    border-radius: 18px 18px 18px 75px;
+    z-index: -1;
+}
+
+/* Main image */
+.about-intro-image > img {
+    position: relative;
+    z-index: 1;
+    border-radius: 15px 15px 100px 15px;
+}
+
+/* Floating badge */
+.about-image-badge {
+    z-index: 2;
+    right: -20px;
+    bottom: 35px;
+    min-width: 185px;
+    padding: 24px;
+    border-left: 4px solid var(--accent-color);
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0, 77, 87, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.about-intro-image:hover .about-image-badge {
+    transform: translateY(-5px);
+}
+
+/* Introduction text refinement */
+.about-intro-content > p {
+    line-height: 2;
+}
+
+.about-intro-content .btn {
+    margin-top: 18px;
+}
+
+/* Mobile adjustment */
+@media (max-width: 576px) {
+
+    .about-intro-image::before {
+        top: -8px;
+        left: -8px;
+    }
+
+    .about-image-badge {
+        right: 5px;
+        bottom: 18px;
+        min-width: 150px;
+        padding: 17px;
+    }
+
+}
+
+/* ========================================
+   MISSION, VISION & VALUES - PREMIUM DESIGN
+======================================== */
+
+.mission-vision-section .section-heading {
+    max-width: 720px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.mission-vision-grid {
+    align-items: stretch;
+    gap: 28px;
+}
+
+.mission-card {
+    position: relative;
+    overflow: hidden;
+    padding: 42px 32px;
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 77, 87, 0.035);
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+/* Decorative top accent */
+.mission-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: var(--primary-color);
+    transition: width 0.4s ease;
+}
+
+.mission-card:hover::before {
+    width: 100%;
+}
+
+.mission-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent-color);
+    box-shadow: 0 20px 45px rgba(0, 77, 87, 0.1);
+}
+
+/* Icon styling */
+.mission-card-icon {
+    width: 72px;
+    height: 72px;
+    margin-bottom: 27px;
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    background: linear-gradient(
+        135deg,
+        var(--light-mint),
+        #FFFFFF
+    );
+    color: var(--primary-color);
+    font-size: 30px;
+    transition:
+        transform 0.4s ease,
+        background 0.4s ease,
+        color 0.4s ease;
+}
+
+.mission-card:hover .mission-card-icon {
+    transform: translateY(-4px) rotate(-5deg);
+    background: var(--primary-color);
+    color: var(--white-color);
+}
+
+.mission-card h3 {
+    margin-bottom: 16px;
+    font-size: 21px;
+    letter-spacing: -0.3px;
+}
+
+.mission-card p {
+    font-size: 14px;
+    line-height: 1.95;
+}
+
+/* Mobile refinement */
+@media (max-width: 576px) {
+
+    .mission-vision-section .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .mission-card {
+        padding: 32px 24px;
+    }
+
+}
+
+/* ========================================
+   WHY CHOOSE US - PREMIUM POLISH
+======================================== */
+
+.about-why-container {
+    gap: 85px;
+}
+
+.about-why-content .section-subtitle {
+    margin-bottom: 18px;
+}
+
+.about-why-content h2 {
+    margin-bottom: 22px;
+}
+
+.about-why-content > p {
+    margin-bottom: 35px;
+    line-height: 2;
+}
+
+/* Feature rows */
+.about-why-feature {
+    gap: 18px;
+    margin-bottom: 28px;
+    padding: 18px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.about-why-feature:hover {
+    transform: translateX(6px);
+    border-color: var(--border-color);
+    background: var(--background-color);
+}
+
+.about-why-feature > span {
+    width: 44px;
+    height: 44px;
+    box-shadow: 0 5px 15px rgba(22, 138, 150, 0.12);
+}
+
+.about-why-feature h3 {
+    font-size: 17px;
+}
+
+.about-why-feature p {
+    line-height: 1.9;
+}
+
+/* Image composition */
+.about-why-image {
+    position: relative;
+    isolation: isolate;
+}
+
+.about-why-image::before {
+    content: "";
+    position: absolute;
+    top: -16px;
+    right: -16px;
+    width: 75%;
+    height: 75%;
+    border: 2px solid var(--accent-color);
+    border-radius: 18px 75px 18px 18px;
+    z-index: -1;
+}
+
+.about-why-image img {
+    position: relative;
+    z-index: 1;
+    border-radius: 100px 15px 15px 15px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+
+    .about-why-container {
+        gap: 45px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .about-why-feature {
+        padding: 14px 10px;
+    }
+
+    .about-why-image::before {
+        top: -8px;
+        right: -8px;
+    }
+
+}
+
+/* ========================================
+   ABOUT CTA - PREMIUM DESIGN
+======================================== */
+
+.about-cta-section {
+    position: relative;
+    overflow: hidden;
+    padding: 105px 0;
+    background: linear-gradient(
+        120deg,
+        #004D57 0%,
+        #006D78 55%,
+        #168A96 100%
+    );
+}
+
+/* Decorative background circles */
+.about-cta-section::before,
+.about-cta-section::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.about-cta-section::before {
+    width: 380px;
+    height: 380px;
+    top: -190px;
+    left: -100px;
+}
+
+.about-cta-section::after {
+    width: 300px;
+    height: 300px;
+    right: -100px;
+    bottom: -160px;
+}
+
+.about-cta-content {
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+}
+
+.about-cta-content .section-subtitle {
+    display: inline-block;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.about-cta-content h2 {
+    margin-bottom: 22px;
+    font-size: clamp(34px, 4.5vw, 48px);
+    line-height: 1.2;
+}
+
+.about-cta-content > p {
+    margin-bottom: 35px;
+    line-height: 1.9;
+}
+
+/* CTA button */
+.about-cta-content .btn {
+    min-width: 210px;
+    padding: 16px 28px;
+    border-radius: 6px;
+    font-weight: 700;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.about-cta-content .btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    .about-cta-section {
+        padding: 75px 0;
+    }
+
+    .about-cta-content h2 {
+        font-size: 32px;
+    }
+
+}
