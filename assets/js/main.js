@@ -71,7 +71,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 /* ========================================
-   2. MOBILE DROPDOWNS
+   2. CLICK-BASED DROPDOWNS
 ======================================== */
 
 const dropdownItems = document.querySelectorAll(".nav-item.dropdown");
@@ -82,49 +82,75 @@ dropdownItems.forEach((dropdown) => {
 
     if (!dropdownLink) return;
 
+    dropdownLink.setAttribute("aria-haspopup", "true");
+    dropdownLink.setAttribute("aria-expanded", "false");
+
     dropdownLink.addEventListener("click", (event) => {
 
-        if (window.innerWidth <= 991) {
+        event.preventDefault();
 
-            const isAlreadyOpen = dropdown.classList.contains("open");
-            const linkHref = dropdownLink.getAttribute("href");
+        const isAlreadyOpen = dropdown.classList.contains("open");
 
-            // First tap: open the dropdown
-            if (!isAlreadyOpen) {
+        // Close all dropdowns first
+        dropdownItems.forEach((item) => {
+            item.classList.remove("open");
 
-                event.preventDefault();
+            const link = item.querySelector(":scope > .nav-link");
 
-                dropdownItems.forEach((item) => {
-                    item.classList.remove("open");
-                });
+            link?.setAttribute("aria-expanded", "false");
+        });
 
-                dropdown.classList.add("open");
+        // Open the clicked dropdown if it was closed
+        if (!isAlreadyOpen) {
 
-            }
-
-            // Second tap: follow the parent page link
-            else if (linkHref && linkHref !== "#") {
-
-                navigation?.classList.remove("active");
-                menuToggle?.classList.remove("active");
-
-                menuToggle?.setAttribute("aria-expanded", "false");
-
-            }
-
-            // For links with href="#", close the dropdown
-            else {
-
-                event.preventDefault();
-                dropdown.classList.remove("open");
-
-            }
+            dropdown.classList.add("open");
+            dropdownLink.setAttribute("aria-expanded", "true");
 
         }
 
     });
 
 });
+
+// Close dropdowns when clicking outside
+document.addEventListener("click", (event) => {
+
+    if (!event.target.closest(".nav-item.dropdown")) {
+
+        dropdownItems.forEach((item) => {
+            item.classList.remove("open");
+
+            const link = item.querySelector(":scope > .nav-link");
+
+            link?.setAttribute("aria-expanded", "false");
+        });
+
+    }
+
+});
+
+// Close dropdown after selecting a submenu page
+dropdownItems.forEach((dropdown) => {
+
+    dropdown.querySelectorAll(".dropdown-menu a").forEach((link) => {
+
+        link.addEventListener("click", () => {
+
+            dropdownItems.forEach((item) => {
+                item.classList.remove("open");
+            });
+
+            navigation?.classList.remove("active");
+            menuToggle?.classList.remove("active");
+
+            menuToggle?.setAttribute("aria-expanded", "false");
+
+        });
+
+    });
+
+});
+
 
 
     /* ========================================

@@ -487,7 +487,7 @@ textarea {
     transition: transform 0.3s ease;
 }
 
-.nav-item.dropdown:hover .dropdown-arrow {
+.nav-item.dropdown.open .dropdown-arrow {
     transform: rotate(225deg) translateY(-2px);
 }
 
@@ -521,8 +521,7 @@ textarea {
                 transform 0.3s ease;
 }
 
-.nav-item.dropdown:hover > .dropdown-menu,
-.nav-item.dropdown:focus-within > .dropdown-menu {
+.nav-item.dropdown.open > .dropdown-menu {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
@@ -624,9 +623,13 @@ textarea {
    16. FOOTER
 ========================================= */
 
-.main-footer {
+.site-footer {
+    display: block;
+    width: 100%;
     background: #003F48;
-    color: var(--white-color);
+    color: #FFFFFF;
+    position: relative;
+    z-index: 2;
 }
 
 .footer-container {

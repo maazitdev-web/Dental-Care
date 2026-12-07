@@ -10,7 +10,10 @@ document.addEventListener("DOMContentLoaded", () => {
         "(prefers-reduced-motion: reduce)"
     ).matches;
 
-    // Prepare staggered children first
+    // ========================================
+    // STAGGERED ANIMATIONS
+    // ========================================
+
     document.querySelectorAll(".reveal-stagger").forEach(group => {
 
         Array.from(group.children).forEach((child, index) => {
@@ -24,6 +27,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         });
 
+    });
 
     // ========================================
     // ABOUT PAGE - ANIMATED STATISTICS
@@ -33,7 +37,7 @@ document.addEventListener("DOMContentLoaded", () => {
         ".about-stat-item h3"
     );
 
-    if (statNumbers.length) {
+    if (statNumbers.length && !reducedMotion) {
 
         const animateStat = (element) => {
 
@@ -54,11 +58,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 );
 
                 const easedProgress = 1 - Math.pow(1 - progress, 4);
-                const currentNumber = Math.floor(
-                    targetNumber * easedProgress
-                );
 
-                element.textContent = currentNumber + suffix;
+                element.textContent =
+                    Math.floor(targetNumber * easedProgress) + suffix;
 
                 if (progress < 1) {
                     requestAnimationFrame(updateNumber);
@@ -72,14 +74,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         };
 
-        if (reducedMotion || !("IntersectionObserver" in window)) {
-
-            // Keep original values when reduced motion is enabled
-            statNumbers.forEach(element => {
-                element.style.opacity = "1";
-            });
-
-        } else {
+        if ("IntersectionObserver" in window) {
 
             const statsObserver = new IntersectionObserver(
                 (entries, observer) => {
@@ -87,18 +82,14 @@ document.addEventListener("DOMContentLoaded", () => {
                     entries.forEach(entry => {
 
                         if (entry.isIntersecting) {
-
                             animateStat(entry.target);
                             observer.unobserve(entry.target);
-
                         }
 
                     });
 
                 },
-                {
-                    threshold: 0.5
-                }
+                { threshold: 0.5 }
             );
 
             statNumbers.forEach(element => {
@@ -109,15 +100,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
     }
 
+    // ========================================
+    // SCROLL REVEAL ANIMATIONS
+    // ========================================
 
-    });
-
-    // Collect all reveal elements
     const revealElements = document.querySelectorAll(
         ".reveal, .reveal-up, .reveal-left, .reveal-right, .reveal-scale"
     );
 
-    // Respect reduced-motion preferences
     if (reducedMotion || !("IntersectionObserver" in window)) {
 
         revealElements.forEach(element => {
@@ -125,9 +115,9 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
         return;
+
     }
 
-    // Observe elements as they enter the viewport
     const revealObserver = new IntersectionObserver(
         (entries, observer) => {
 
