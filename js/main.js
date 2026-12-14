@@ -149,6 +149,149 @@ dropdownItems.forEach((dropdown) => {
 
     });
 
+
+    
+/* ========================================
+   5. DRAGGABLE INFINITE IMAGE GALLERY
+======================================== */
+
+const gallery = document.getElementById("dental-gallery");
+
+if (gallery) {
+    const track = gallery.querySelector(".sm-gallery-track");
+
+    if (track && track.children.length) {
+
+        const originalItems = [...track.children];
+
+        originalItems.forEach(item => {
+            const clone = item.cloneNode(true);
+            clone.setAttribute("aria-hidden", "true");
+            track.appendChild(clone);
+        });
+
+        track.querySelectorAll("img").forEach(img => {
+            img.draggable = false;
+        });
+
+        let position = 0;
+        let groupWidth = 0;
+        let dragging = false;
+        let hovering = false;
+        let startX = 0;
+        let startPosition = 0;
+        let moved = false;
+
+        const speed = 0.45;
+
+        function measure() {
+            groupWidth = track.scrollWidth / 2;
+        }
+
+        function render() {
+            track.style.transform =
+                `translate3d(${-position}px, 0, 0)`;
+        }
+
+        function normalize() {
+            if (!groupWidth) return;
+
+            position = ((position % groupWidth) + groupWidth) % groupWidth;
+        }
+
+        // Automatic scrolling
+        function animate() {
+            if (!dragging && !hovering && groupWidth > 0) {
+                position += speed;
+                normalize();
+                render();
+            }
+
+            requestAnimationFrame(animate);
+        }
+
+        // Pause on hover
+        gallery.addEventListener("mouseenter", () => {
+            hovering = true;
+        });
+
+        gallery.addEventListener("mouseleave", () => {
+            hovering = false;
+        });
+
+        // Mouse drag
+        gallery.addEventListener("mousedown", event => {
+            if (event.button !== 0) return;
+
+            dragging = true;
+            moved = false;
+            startX = event.clientX;
+            startPosition = position;
+
+            gallery.classList.add("is-dragging");
+            event.preventDefault();
+        });
+
+        document.addEventListener("mousemove", event => {
+            if (!dragging) return;
+
+            const distance = event.clientX - startX;
+
+            if (Math.abs(distance) > 4) moved = true;
+
+            position = startPosition - distance;
+            normalize();
+            render();
+        });
+
+        document.addEventListener("mouseup", () => {
+            dragging = false;
+            gallery.classList.remove("is-dragging");
+        });
+
+        // Touch drag
+        gallery.addEventListener("touchstart", event => {
+            const touch = event.touches[0];
+
+            dragging = true;
+            moved = false;
+            startX = touch.clientX;
+            startPosition = position;
+        }, { passive: true });
+
+        gallery.addEventListener("touchmove", event => {
+            if (!dragging) return;
+
+            const distance = event.touches[0].clientX - startX;
+
+            if (Math.abs(distance) > 4) moved = true;
+
+            position = startPosition - distance;
+            normalize();
+            render();
+        }, { passive: true });
+
+        gallery.addEventListener("touchend", () => {
+            dragging = false;
+        });
+
+        // Prevent link opening after a drag
+        gallery.addEventListener("click", event => {
+            if (moved) {
+                event.preventDefault();
+                event.stopPropagation();
+                moved = false;
+            }
+        }, true);
+
+        window.addEventListener("resize", measure);
+
+        measure();
+        requestAnimationFrame(animate);
+    }
+}
+
+
 });
 
 

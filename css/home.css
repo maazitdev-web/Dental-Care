@@ -1377,38 +1377,112 @@
 }
 
 
-/* =====================================================
-   13. GALLERY
-===================================================== */
+
+/* ========================================
+   DRAGGABLE INFINITE DENTAL GALLERY
+======================================== */
 
 .sm-gallery {
-    background: var(--home-background);
+    background: #ffffff;
+    padding: 55px 0 0;
+    overflow: hidden;
 }
 
-.sm-gallery-grid {
-    display: grid;
-    grid-template-columns: 1.15fr 1fr 1fr 1.15fr;
-    gap: 18px;
+.sm-gallery-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.sm-gallery-heading span {
+    color: var(--home-primary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.sm-gallery-slider {
+    width: 100%;
+    overflow: hidden;
+    cursor: grab;
+    user-select: none;
+    touch-action: pan-y;
+}
+
+.sm-gallery-slider.is-dragging {
+    cursor: grabbing;
+}
+
+.sm-gallery-track {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    width: max-content;
+    will-change: transform;
 }
 
 .sm-gallery-item {
     display: block;
+    flex: 0 0 320px;
     height: 235px;
     overflow: hidden;
-    border-radius: 12px;
+    border-radius: 16px;
     background: var(--home-light);
+    pointer-events: auto;
 }
 
 .sm-gallery-item img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform .7s ease;
+    pointer-events: none;
+    transition: transform .5s ease;
 }
 
 .sm-gallery-item:hover img {
-    transform: scale(1.1);
+    transform: scale(1.06);
 }
+
+.sm-gallery-bottom {
+    height: 55px;
+    margin: 30px 24px 0;
+    background: #005F6B;
+    border-radius: 45px 45px 0 0;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .sm-gallery {
+        padding-top: 40px;
+    }
+
+    .sm-gallery-track {
+        gap: 16px;
+    }
+
+    .sm-gallery-item {
+        flex-basis: 250px;
+        height: 190px;
+    }
+
+    .sm-gallery-bottom {
+        margin-inline: 12px;
+        height: 35px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .sm-gallery-item {
+        flex-basis: 220px;
+        height: 165px;
+    }
+
+}
+
 
 
 /* =====================================================
@@ -2188,4 +2262,21 @@
     .sm-hero-review-stars {
         display: none;
     }
+}
+/* Gallery spacing above footer */
+.sm-gallery {
+    padding: 45px 0 0;
+    margin: 0;
+}
+
+.sm-gallery-heading {
+    margin-bottom: 25px;
+}
+
+.sm-gallery-bottom {
+    display: none;
+}
+/* Space between gallery and footer */
+.sm-gallery {
+    padding-bottom: 45px;
 }

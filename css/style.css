@@ -9,7 +9,7 @@
    1. GOOGLE FONT IMPORT
 ========================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Urbanist:wght@400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 
 /* =========================================
@@ -34,8 +34,8 @@
     --muted-color: #84999D;
     --border-color: #DCECEF;
 
-    --font-heading: "Urbanist", sans-serif;
-    --font-primary: "Inter", sans-serif;
+--font-heading: "Manrope", sans-serif;
+--font-primary: "DM Sans", sans-serif;
 
     --font-size-h1: 76px;
     --font-size-h2: 56px;
@@ -132,9 +132,15 @@ select {
 }
 
 
-/* =========================================
-   4. TYPOGRAPHY
-========================================= */
+/* GLOBAL TYPOGRAPHY */
+
+body {
+    font-family: var(--font-primary);
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.75;
+    color: var(--text-color);
+}
 
 h1,
 h2,
@@ -149,35 +155,26 @@ h6 {
 }
 
 h1 {
-    font-size: var(--font-size-h1);
+    font-size: clamp(48px, 5.5vw, 72px);
 }
 
 h2 {
-    font-size: var(--font-size-h2);
+    font-size: clamp(36px, 4vw, 52px);
 }
 
 h3 {
-    font-size: var(--font-size-h3);
+    font-size: 26px;
 }
 
 h4 {
-    font-size: var(--font-size-h4);
+    font-size: 22px;
 }
 
 p {
-    margin-bottom: 0;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.75;
 }
-
-.section-subtitle {
-    display: inline-block;
-    margin-bottom: 18px;
-    color: var(--primary-color);
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
 
 /* =========================================
    5. CONTAINER AND SECTIONS
@@ -1182,4 +1179,60 @@ textarea {
         gap: 15px;
     }
 
+}
+/* =========================================
+   PROFESSIONAL NAVIGATION & BUTTONS
+========================================= */
+
+/* Navigation */
+.nav-link {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.1px;
+}
+
+/* Dropdown links */
+.dropdown-menu a {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Main buttons */
+.btn,
+.btn-light {
+    font-family: var(--font-heading);
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.2px;
+}
+
+/* Header phone */
+.header-phone-content span {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.header-phone-content strong {
+    font-size: 14px;
+    font-weight: 800;
+}
+
+/* Section subtitles */
+.section-subtitle {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* Footer text */
+.footer-links a,
+.footer-contact p {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.footer-bottom p,
+.footer-legal-links a {
+    font-size: 13px;
+    font-weight: 500;
 }
