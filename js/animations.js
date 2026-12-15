@@ -1,7 +1,7 @@
 
 /* =========================================
-   DENTAL CARE - GLOBAL ANIMATIONS
-   VANILLA JAVASCRIPT + CSS
+   DENTAL CARE - OPTIMIZED ANIMATIONS
+   VANILLA JAVASCRIPT
 ========================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -16,132 +16,142 @@ document.addEventListener("DOMContentLoaded", () => {
 
     document.querySelectorAll(".reveal-stagger").forEach(group => {
 
-        Array.from(group.children).forEach((child, index) => {
+        [...group.children].forEach((child, index) => {
 
             child.classList.add("reveal-up");
 
-            child.style.setProperty(
-                "--reveal-delay",
-                `${index * 120}ms`
-            );
+            const delay = Math.min(index * 70, 350);
+
+            child.style.setProperty("--reveal-delay", `${delay}ms`);
 
         });
 
     });
 
     // ========================================
-    // ABOUT PAGE - ANIMATED STATISTICS
+    // ANIMATED STATISTICS
     // ========================================
 
     const statNumbers = document.querySelectorAll(
         ".about-stat-item h3"
     );
 
-    if (statNumbers.length && !reducedMotion) {
+    function animateStat(element) {
 
-        const animateStat = (element) => {
+        const originalText = element.textContent.trim();
+        const targetNumber = parseInt(originalText, 10);
+        const suffix = originalText.replace(/[0-9]/g, "");
 
-            const originalText = element.textContent.trim();
-            const targetNumber = parseInt(originalText, 10);
-            const suffix = originalText.replace(/[0-9]/g, "");
+        if (Number.isNaN(targetNumber)) return;
 
-            if (Number.isNaN(targetNumber)) return;
+        const duration = 1400;
+        const startTime = performance.now();
 
-            const duration = 1800;
-            const startTime = performance.now();
+        function updateNumber(currentTime) {
 
-            const updateNumber = (currentTime) => {
-
-                const progress = Math.min(
-                    (currentTime - startTime) / duration,
-                    1
-                );
-
-                const easedProgress = 1 - Math.pow(1 - progress, 4);
-
-                element.textContent =
-                    Math.floor(targetNumber * easedProgress) + suffix;
-
-                if (progress < 1) {
-                    requestAnimationFrame(updateNumber);
-                } else {
-                    element.textContent = originalText;
-                }
-
-            };
-
-            requestAnimationFrame(updateNumber);
-
-        };
-
-        if ("IntersectionObserver" in window) {
-
-            const statsObserver = new IntersectionObserver(
-                (entries, observer) => {
-
-                    entries.forEach(entry => {
-
-                        if (entry.isIntersecting) {
-                            animateStat(entry.target);
-                            observer.unobserve(entry.target);
-                        }
-
-                    });
-
-                },
-                { threshold: 0.5 }
+            const progress = Math.min(
+                (currentTime - startTime) / duration,
+                1
             );
 
-            statNumbers.forEach(element => {
-                statsObserver.observe(element);
-            });
+            const eased = 1 - Math.pow(1 - progress, 3);
 
+            element.textContent =
+                Math.floor(targetNumber * eased) + suffix;
+
+            if (progress < 1) {
+                requestAnimationFrame(updateNumber);
+            } else {
+                element.textContent = originalText;
+            }
         }
 
+        requestAnimationFrame(updateNumber);
     }
 
     // ========================================
-    // SCROLL REVEAL ANIMATIONS
+    // REDUCED MOTION SUPPORT
     // ========================================
 
-    const revealElements = document.querySelectorAll(
-        ".reveal, .reveal-up, .reveal-left, .reveal-right, .reveal-scale"
-    );
+    if (reducedMotion) {
 
-    if (reducedMotion || !("IntersectionObserver" in window)) {
-
-        revealElements.forEach(element => {
+        document.querySelectorAll(
+            ".reveal, .reveal-up, .reveal-left, .reveal-right, .reveal-scale"
+        ).forEach(element => {
             element.classList.add("is-visible");
         });
 
         return;
-
     }
+
+    // ========================================
+    // SCROLL REVEAL
+    // ========================================
+
+    if (!("IntersectionObserver" in window)) {
+
+        document.querySelectorAll(
+            ".reveal, .reveal-up, .reveal-left, .reveal-right, .reveal-scale"
+        ).forEach(element => {
+            element.classList.add("is-visible");
+        });
+
+        return;
+    }
+
+    const revealElements = document.querySelectorAll(
+        ".reveal, .reveal-up, .reveal-left, .reveal-right, .reveal-scale"
+    );
 
     const revealObserver = new IntersectionObserver(
         (entries, observer) => {
 
             entries.forEach(entry => {
 
-                if (entry.isIntersecting) {
+                if (!entry.isIntersecting) return;
 
-                    entry.target.classList.add("is-visible");
-
-                    observer.unobserve(entry.target);
-
-                }
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
 
             });
 
         },
         {
-            threshold: 0.15,
-            rootMargin: "0px 0px -40px 0px"
+            threshold: 0.05,
+            rootMargin: "0px 0px 30px 0px"
         }
     );
 
     revealElements.forEach(element => {
         revealObserver.observe(element);
     });
+
+    // ========================================
+    // STATISTICS OBSERVER
+    // ========================================
+
+    if (statNumbers.length) {
+
+        const statsObserver = new IntersectionObserver(
+            (entries, observer) => {
+
+                entries.forEach(entry => {
+
+                    if (!entry.isIntersecting) return;
+
+                    animateStat(entry.target);
+                    observer.unobserve(entry.target);
+
+                });
+
+            },
+            { threshold: 0.3 }
+        );
+
+        statNumbers.forEach(element => {
+            statsObserver.observe(element);
+        });
+
+    }
 
 });
