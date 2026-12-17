@@ -30,36 +30,68 @@
         </div>
     </div>
 
-    <!-- Header -->
+    <!-- =====================================
+         MAIN HEADER
+    ====================================== -->
+
     <header class="main-header" id="main-header">
+
         <div class="container header-container">
 
+            <!-- LOGO -->
+
             <a href="index.html" class="site-logo">
+
                 <span class="logo-icon">D</span>
-                <span class="logo-text">Dental<span>Care</span></span>
+
+                <span class="logo-text">
+                    Dental<span>Care</span>
+                </span>
+
             </a>
 
+
+            <!-- NAVIGATION -->
+
             <nav class="navigation" id="navigation">
+
                 <ul class="nav-list">
 
                     <li class="nav-item">
                         <a href="index.html" class="nav-link">Home</a>
                     </li>
 
+                    <!-- SERVICES DROPDOWN -->
+
                     <li class="nav-item dropdown">
-                        <a href="services.html" class="nav-link dropdown-toggle">Services</a>
+
+                        <a href="services.html" class="nav-link">
+                            Services
+                            <span class="dropdown-arrow"></span>
+                        </a>
+
                         <ul class="dropdown-menu">
                             <li><a href="services.html">Our Services</a></li>
                             <li><a href="services-detail.html">Services Detail</a></li>
                         </ul>
+
                     </li>
+
 
                     <li class="nav-item">
                         <a href="dentists.html" class="nav-link">Dentists</a>
                     </li>
 
+
+                    <!-- PAGES DROPDOWN -->
+
                     <li class="nav-item dropdown">
-                        <a href="#" class="nav-link dropdown-toggle">Pages</a>
+
+                        <a href="#" class="nav-link active">
+                            Pages
+                            <span class="dropdown-arrow"></span>
+                        </a>
+
                         <ul class="dropdown-menu">
                             <li><a href="about.html">About Us</a></li>
                             <li><a href="contact.html">Contact Us</a></li>
@@ -68,14 +100,23 @@
                             <li><a href="pricing.html">Pricing</a></li>
                             <li><a href="login.html">Login</a></li>
                         </ul>
+
                     </li>
 
-                    <li class="nav-item dropdown active">
-                        <a href="blog.html" class="nav-link dropdown-toggle">Blog</a>
+
+                    <!-- BLOG DROPDOWN -->
+
+                    <li class="nav-item dropdown">
+
+                        <a href="blog.html" class="nav-link">
+                            Blog
+                            <span class="dropdown-arrow"></span>
+                        </a>
+
                         <ul class="dropdown-menu">
                             <li><a href="blog.html">Blog</a></li>
                             <li><a href="load-more.html">Load More</a></li>
-                            <li><a href="single-blog.html" class="active">Single Blog</a></li>
+                            <li><a href="single-blog.html">Single Blog</a></li>
                             <li><a href="one-column.html">One Column</a></li>
                             <li><a href="two-column.html">Two Column</a></li>
                             <li><a href="three-column.html">Three Column</a></li>
@@ -83,31 +124,55 @@
                             <li><a href="four-column.html">Four Column</a></li>
                             <li><a href="six-column-full-width.html">Six Column</a></li>
                         </ul>
+
                     </li>
+
 
                     <li class="nav-item">
                         <a href="pricing.html" class="nav-link">Price List</a>
                     </li>
 
+
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Live Chat</a>
+                    </li>
+
                 </ul>
+
             </nav>
 
+
+            <!-- HEADER CONTACT -->
+
             <div class="header-contact">
+
                 <div class="header-phone-icon">☎</div>
+
                 <div class="header-phone-content">
-                    <span>Call Us Today</span>
+                    <span>Call Us Today:</span>
                     <a href="tel:+61383766284">+61 3 8376 6284</a>
                 </div>
+
             </div>
 
-            <button class="menu-toggle" id="menu-toggle"
-                aria-label="Open navigation menu" aria-expanded="false">
+
+            <!-- MOBILE MENU BUTTON -->
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navigation">
+
                 <span></span>
                 <span></span>
                 <span></span>
+
             </button>
 
         </div>
+
     </header>
 
     <main>
@@ -475,8 +540,12 @@
         </div>
     </footer>
 
-    <script src="js/main.js"></script>
-    <script src="js/animations.js"></script>
+ <!-- LENIS SMOOTH SCROLL -->
+<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+
+<!-- JAVASCRIPT -->
+<script src="js/main.js"></script>
+<script src="js/animations.js"></script>
 
 </body>
 </html>

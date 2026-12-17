@@ -93,6 +93,36 @@ if (typeof Lenis !== "undefined") {
         ".nav-item.dropdown"
     );
 
+// =========================================
+// AUTOMATIC ACTIVE PAGE HIGHLIGHTING
+// =========================================
+
+const currentPage = window.location.pathname
+    .split("/")
+    .pop() || "index.html";
+
+document.querySelectorAll(".nav-list a[href]").forEach(link => {
+    const href = link.getAttribute("href");
+
+    if (!href || href === "#" || href.startsWith("tel:")) {
+        return;
+    }
+
+    const linkPage = href.split("/").pop().split("?")[0];
+
+    if (linkPage === currentPage) {
+        link.classList.add("active");
+
+        const parentDropdown = link.closest(".nav-item.dropdown");
+
+        if (parentDropdown) {
+            parentDropdown.querySelector(":scope > .nav-link")
+                ?.classList.add("active");
+        }
+    }
+});
+
+
     dropdownItems.forEach(dropdown => {
 
         const dropdownLink = dropdown.querySelector(

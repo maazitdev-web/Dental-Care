@@ -283,28 +283,27 @@
     .announcement-social {
         display: none;
     }
+/* Typography */
 
-    /* Typography */
+h1 {
+    font-size: clamp(32px, 8vw, 40px);
+}
 
-    h1 {
-        font-size: 34px;
-    }
+h2 {
+    font-size: clamp(28px, 6vw, 34px);
+}
 
-    h2 {
-        font-size: 29px;
-    }
+h3 {
+    font-size: 21px;
+}
 
-    h3 {
-        font-size: 21px;
-    }
+.section-heading {
+    margin-bottom: 35px;
+}
 
-    .section-heading {
-        margin-bottom: 35px;
-    }
-
-    .section-heading h2 {
-        font-size: 32px;
-    }
+.section-heading h2 {
+    font-size: clamp(28px, 6vw, 34px);
+}
 
     /* Page banners */
 
